@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Check Bash syntax
+        run: |
+          bash -n scripts/error_counter.sh
+          bash -n scripts/ssh_failure_detector.sh
+          bash -n scripts/log_analyzer.sh
+          bash -n scripts/daily_report.sh
+          bash -n tests/test_logs.sh
+
+      - name: Run automated tests
+        run: bash tests/test_logs.sh

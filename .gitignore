@@ -1,0 +1,14 @@
+# Generated reports
+reports/*.txt
+reports/cron_execution.log
+
+# Temporary test files
+logs/empty_test.log
+logs/sample_backup.log
+
+# Secrets and credentials
+*.pem
+.env
+
+# Editor and OS files
+.DS_Store

@@ -86,7 +86,7 @@ automated-log-analyzer/
 │
 ├── docs/
 │   └── images/
-│       ├── log-analysis-output.png
+│       ├── log-analysis.png
 │       └── github-actions-success.png
 │
 ├── logs/
@@ -260,7 +260,7 @@ cat reports/cron_execution.log
 
 The following screenshot demonstrates the log analyzer executing on an Ubuntu EC2 instance, including log analysis and SSH security monitoring.
 
-![Log Analysis Output](docs/images/log-analysis-output.png)
+![Log Analysis Output](docs/images/log-analysis.png)
 
 ---
 
